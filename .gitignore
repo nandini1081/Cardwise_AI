@@ -1,0 +1,8 @@
+# data stays out of git (large, and never commit customer-like data)
+data/
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.db
